@@ -4,7 +4,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 name = "bento_notification_service"
-version = "4.0.2"
+version = "4.1.0"
 description = "Notification service for the Bento platform."
 authors = [
     "David Lougheed <david.lougheed@mail.mcgill.ca>",
@@ -27,22 +27,22 @@ classifiers = [
 
 [tool.poetry.dependencies]
 python = "^3.12.0"
-bento-lib = {version = "^18.2.0", extras = ["fastapi"]}
-alembic = "^1.16.0"
-SQLAlchemy = {version = "~2.1.9", extras = ["asyncio"]}
+bento-lib = {version = "^18.5.0", extras = ["fastapi"]}
+alembic = "^1.20.1"
+SQLAlchemy = {version = "~2.1.10", extras = ["asyncio"]}
 greenlet = "^3.2.0"  # required by SQLAlchemy asyncio; its own marker excludes macOS arm64
-pydantic = "^2.13.5"
-fastapi = "^0.163.1"
+pydantic = "^2.14.4"
+fastapi = "^0.168.1"
 aiosqlite = "^0.22.1"
 
 [tool.poetry.group.dev.dependencies]
-tox = "^4.31.0"
-coverage = "^7.15.4"
-pytest = "^9.0.1"
-pytest-cov = "^7.0.0"
-debugpy = "^1.8.17"
-ruff = "^0.17.5"
-httpx2 = "^2.13.1"
+tox = "^4.69.1"
+coverage = "^7.18.0"
+pytest = "^9.2.0"
+pytest-cov = "^7.1.0"
+debugpy = "^1.8.22"
+ruff = "^0.17.7"
+httpx2 = "^2.18.1"
 pytest-asyncio = "^1.4.1.post1"
 
 [tool.ruff]
